@@ -28,3 +28,6 @@ Before going freelance, I was lead full-stack engineer at an industrial gas-anal
 ---
 
 **Open to** freelance projects and software or security engineering roles → [askcal.co.uk](https://askcal.co.uk)
+
+<img width="2172" height="724" alt="image" src="https://github.com/user-attachments/assets/06f6e8c4-aaad-4079-8b5f-f1c4eb43902e" />
+
