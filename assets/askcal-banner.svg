@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 226" width="1000" height="226">
+  <title>AskCal</title>
+  <desc>Blue AskCal wordmark on yellow with a diagonal panel and a simple circuit motif.</desc>
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#91AAFF" opacity=".33"/>
+    </pattern>
+    <clipPath id="edge"><path d="M632 0H1000V226H780Z"/></clipPath>
+  </defs>
+  <rect width="1000" height="226" fill="#FFDF49"/>
+  <path d="M632 0H1000V226H780Z" fill="#102B88"/>
+  <g clip-path="url(#edge)" aria-hidden="true">
+    <rect x="632" width="368" height="226" fill="url(#dots)"/>
+    <path d="M712 55H811L870 113H960M870 113L824 172H779" fill="none" stroke="#A2B8FF" stroke-width="2"/>
+    <path d="M870 113H960" fill="none" stroke="#FFDF49" stroke-width="3"/>
+    <circle cx="870" cy="113" r="8" fill="#102B88" stroke="#FFDF49" stroke-width="3"/>
+    <circle cx="960" cy="113" r="5" fill="#FFDF49"/>
+    <circle cx="811" cy="55" r="4" fill="#A2B8FF"/>
+    <circle cx="824" cy="172" r="4" fill="#A2B8FF"/>
+  </g>
+  <g fill="#102B88">
+    <text x="46" y="52" font-family="monospace" font-size="22" letter-spacing="3" font-weight="700">INDEPENDENT SOFTWARE</text>
+    <text x="39" y="152" font-family="Arial, Helvetica, sans-serif" font-size="108" font-weight="900" letter-spacing="-7">AskCal</text>
+    <text x="47" y="193" font-family="monospace" font-size="20" letter-spacing="2">LONDON, UK</text>
+  </g>
+</svg>
