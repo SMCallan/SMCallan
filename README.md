@@ -1,23 +1,9 @@
-![AskCal: independent software engineering, London, UK](./assets/askcal-banner.svg)
+# Indie developer · Callan
 
-# Callan Smith-MacDonald
+[**askcal.co.uk ↗**](https://askcal.co.uk/)
 
-**Independent software engineer and founder of [AskCal](https://askcal.co.uk/).** I build online shops, booking systems and data tools for small organisations. I work across the whole system, from the first screen a customer sees to the integrations and admin tools that keep it running.
+I’m interested in computer science: cybersecurity, software engineering, AI, and the infrastructure that makes it all run.
 
-## Explore the code
+![Python](https://img.shields.io/badge/Python-306998?style=flat-square&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-C84124?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=171717) ![TypeScript](https://img.shields.io/badge/TypeScript-235A97?style=flat-square&logo=typescript&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-292D32?style=flat-square&logo=linux&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-B94704?style=flat-square&logo=cloudflare&logoColor=white)
 
-**[TIERRA-SIM](https://github.com/SMCallan/tierra-sim):** a deterministic digital-evolution simulator I built for my MSc dissertation. It includes a browser interface for watching digital organisms mutate and exchange code, plus an experiment runner and analysis tools.
-
-**Secure Engineering Role Radar:** a job-market data project for London. The [Python pipeline](https://github.com/SMCallan/JobDevOpEngine) imports, deduplicates and ranks listings in Cloudflare D1; the [React dashboard](https://github.com/SMCallan/my-job-board) makes them searchable through a Workers API.
-
-## Selected client work
-
-- **Braided by Christiana:** paid workshop bookings with Stripe, confirmation emails and a guest-list tool for check-in.
-- **Solidarity Collective:** an online shop for campaign merchandise with product variants, delivery and event collection.
-- **Million Words Against Fascism:** a touring exhibition website with multilingual visitor information, venue pages and QR links from print to web.
-
-## Background
-
-MSc Computer Science (Distinction). Before running AskCal, I worked in NHS mental health services and reverse-engineered legacy software for gas-analysis instruments. These days I reach for TypeScript, React, Python and SQL, often on Cloudflare Workers and D1.
-
-**London, UK · [Portfolio and enquiries ↗](https://askcal.co.uk/)**
+![GPT](https://img.shields.io/badge/GPT-145C4A?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-903F29?style=flat-square&logo=claude&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-344CB7?style=flat-square&logo=googlegemini&logoColor=white)
